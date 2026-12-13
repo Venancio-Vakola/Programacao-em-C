@@ -1,0 +1,15 @@
+// Leia o valor de uma compra. Se for superior a 100.000 Kz, aplique 10% de desconto; caso contrário, não aplique. Apresente o valor final.
+
+#include <stdio.h>
+    int main() {
+        int Valor;
+            printf("Insira o valor da compra: ");
+            scanf("%d", &Valor);
+        if(Valor>100000) {
+            printf("Desconto aplicável, valor líquido a pagar é de: %d", Valor-Valor*10/100);
+        }
+        else {
+            printf("Desconto não alicável, valor líquido da compra é de: %d", Valor);
+        }
+    return 0;
+    }
