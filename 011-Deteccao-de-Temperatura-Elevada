@@ -1,0 +1,15 @@
+// Leia a temperatura de um dia e apresente «Temperatura elevada» caso seja superior a 30 graus.
+
+#include <stdio.h>
+    int main() {
+        int Temperatura;
+            printf("Insere a temperatura do dia: ");
+            scanf("%d", &Temperatura);
+    if(Temperatura>30) {
+        printf("Temperatura Elevada");
+    }
+        else {
+            printf("Temperatura não elevada");
+        }
+    return 0;
+        }
