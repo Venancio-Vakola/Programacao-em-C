@@ -1,0 +1,15 @@
+//Uma loja oferece desconto especial para compras superiores a 50.000 Kz. Leia o valor e verifique se o cliente tem direito ao desconto.
+
+#include <stdio.h>
+    int main() {
+        int Valor;
+            printf("Insere o valor total da compra: ");
+            scanf("%d", &Valor);
+        if(Valor>50000) {
+            printf("Cliente com direito a desconto especial.");
+        }
+        else {
+            printf("Cliente sem direito a desconto especial.");
+        }
+    return 0;
+    }
