@@ -1,0 +1,10 @@
+// Apresente os números de 100 até 1, em ordem decrescente.
+
+#include <stdio.h>
+    int main() {
+        int i=100;
+            while(i>=1) {
+                printf("%d", i);
+                --i;
+    }
+}    
