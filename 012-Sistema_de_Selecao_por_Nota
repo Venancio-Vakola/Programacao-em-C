@@ -1,0 +1,18 @@
+// Leia a nota de um aluno e apresente uma mensagem caso seja igual ou superior a 10 valores.
+
+#include <stdio.h>
+    int main() {
+        int Nota;
+        printf("Insere a respectiva nota: ");
+        scanf("%d", &Nota);
+        if(Nota<0 || Nota>20) {
+            printf("Erro!, A nota tem que ser entre 0v a 20v");
+        }
+        if(Nota>=10) {
+            printf("Parabéns caro candidato, voce foi selecionado.");
+        }
+        else {
+            printf("Obrigado por ter participado no processo de seleção, desejamos na próxima vez.");
+        }
+        return 0;
+    }
