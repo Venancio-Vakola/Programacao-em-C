@@ -1,0 +1,18 @@
+// Leia o saldo de uma conta e verifique se é superior a 100.000 Kz.
+
+#include <stdio.h>
+    int main () {
+        int Saldo;
+            printf("Introduz o saldo bancário em USD: ");
+            scanf("%d", &Saldo);
+        if(Saldo<0) {
+            printf("Erro! O saldo tem que ser positivo.");
+        }
+        else if(Saldo>100000) {
+            printf("O saldo é suficiente.");
+        }
+        else {
+            printf("Saldo insuficiente.");
+        }
+        return 0;
+    }
