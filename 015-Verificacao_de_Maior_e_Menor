@@ -1,0 +1,21 @@
+// Leia dois números e indique o maior. Caso sejam iguais, apresente uma mensagem informativa.
+
+#include <stdio.h>
+    int main() {
+        int Numero1;
+            printf("Insira o primeiro valor: ");
+            scanf("%d", &Numero1);
+        int Numero2;
+            printf("Insira o segundo valor: ");
+            scanf("%d", &Numero2);
+        if(Numero1-Numero2<0) {
+            printf("Segundo valor é maior que o primeiro.");
+        }
+        else if(Numero1-Numero2>0) {
+            printf("Primeiro valor maior que o segundo.");
+        }
+        else {
+            printf("Os valores inseridos são iguais.");
+        }
+        return 0;
+    }
